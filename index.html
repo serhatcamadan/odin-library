@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Library</h1>
+            <p class="tagline">Manage your books here</p>
+        </header>
+
+        <button type="button" class="btn btn-primary" id="new-book-btn">New Book</button>
+
+        <dialog id="new-book-dialog" class="book-dialog">
+            <h2>Add New Book</h2>
+            <form id="add-book-form">
+                <div class="form-group">
+                    <label for="book-title">Book Title</label>
+                    <input type="text" id="book-title" name="title" placeholder="e.g. Crime and Punishment" required>
+                </div>
+                <div class="form-group">
+                    <label for="book-author">Author</label>
+                    <input type="text" id="book-author" name="author" placeholder="e.g. Fyodor Dostoyevsky" required>
+                </div>
+                <div class="form-group">
+                    <label for="book-pages">Pages</label>
+                    <input type="number" id="book-pages" name="pages" placeholder="e.g. 671" min="1" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label for="book-read">
+                        <input type="checkbox" id="book-read" name="read">
+                        I've read it
+                    </label>
+                </div>
+                <div class="dialog-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-book-btn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Add Book</button>
+                </div>
+            </form>
+        </dialog>
+
+        <section class="books-section">
+            <h2>My Books</h2>
+            <div id="books-list" class="books-list">
+                <!-- Books will be listed here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
